@@ -1,0 +1,20 @@
+{
+  "name": "arm_pyart",
+  "package": "arm_pyart",
+  "version": "1.0.0",
+  "title": "مكتبة arm_pyart — مكتبة pyart للغة APL للغة APL",
+  "description": "مكتبة pyart للغة APL. كلمات عربية للغة APL تلف حزمة pyart.",
+  "entry": "arm_pyart_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arm_pyart"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arm_pyart"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arm_pyart"
+}
