@@ -2,7 +2,7 @@
   "name": "arm_pyart",
   "package": "arm_pyart",
   "version": "1.0.0",
-  "title": "مكتبة arm_pyart — مكتبة pyart للغة APL للغة APL",
+  "title": "مكتبة arm_pyart للغة APL",
   "description": "مكتبة pyart للغة APL. كلمات عربية للغة APL تلف حزمة pyart.",
   "entry": "arm_pyart_funcs.py",
   "license": "PSF-2.0",
