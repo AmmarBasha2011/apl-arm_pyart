@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة arm_pyart للغة APL
 
 مكتبة pyart للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyart`.
